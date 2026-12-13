@@ -16,7 +16,8 @@
 | **Dokument** | **Beschreibung** | **Ziel** |
 |--------------|----------------|----------|
 | [📋 heizstab-projekt-zusammenfassung.md](./heizstab-projekt-zusammenfassung.md) | **PV-integrierte Lösung** mit OpenWB, Modbus und SUNGROW SG10RT | Maximale PV-Überschussnutzung, Smart-Home, Automatisierung |
-| [📋 heizstab-minimalistische-loesung.md](./heizstab-minimalistische-loesung.md) | **Minimalistische Lösungen** – Variante A (Zeitschaltuhr) & Variante B (Ultra-Minimal, nur Thermostat) | Günstiger Frostschutz ohne PV-Integration |
+| [📋 heizstab-variante-a-zeitschaltuhr.md](./heizstab-variante-a-zeitschaltuhr.md) | **Minimal A: Zeitschaltuhr** – Heizstab heizt nur zu festen Zeiten | Günstigster Betrieb bei langen Urlauben (3+ Wochen) |
+| [📋 heizstab-variante-b-ultra-minimal.md](./heizstab-variante-b-ultra-minimal.md) | **Minimal B: Ultra-Minimal** – nur Heizstab + Thermostat (24/7) | Einfachste Lösung für kurze Urlaube (1–3 Wochen) |
 
 ---
 
@@ -67,8 +68,8 @@ Beide Varianten sind **später erweiterbar** (Heizstab gegen stufenlosen My-PV E
 | **Anforderung** | **Empfohlene Lösung** | **Kosten (Material)** | **Aufwand** | **PV-Nutzung** |
 |-----------------|----------------------|------------|------------|----------------|
 | **Maximale PV-Nutzung + Automatisierung** | [PV-integriert (OpenWB)](./heizstab-projekt-zusammenfassung.md) | ~820 € (Selbst) / ~1220–1520 € (Elektriker) | ⭐⭐⭐ | ✅✅✅✅✅ |
-| **Frostschutz 1–3 Wochen, einfachst & konstant** | [Minimal B: Ultra-Minimal (Anhang)](./heizstab-minimalistische-loesung.md#-anhang-variante-b--ultra-minimal-nur-heizstab--thermostat-247) | **~465 €** (Selbst) / ~765–1065 € (Elektriker) | ⭐ | ❌ |
-| **Frostschutz 3+ Wochen, günstiger im Betrieb** | [Minimal A: Zeitschaltuhr](./heizstab-minimalistische-loesung.md) | ~520 € (Selbst) / ~820–1120 € (Elektriker) | ⭐ | ❌ |
+| **Frostschutz 1–3 Wochen, einfachst & konstant** | [Minimal B: Ultra-Minimal](./heizstab-variante-b-ultra-minimal.md) | **~465 €** (Selbst) / ~765–1065 € (Elektriker) | ⭐ | ❌ |
+| **Frostschutz 3+ Wochen, günstiger im Betrieb** | [Minimal A: Zeitschaltuhr](./heizstab-variante-a-zeitschaltuhr.md) | ~520 € (Selbst) / ~820–1120 € (Elektriker) | ⭐ | ❌ |
 | **Später erweiterbar (PV-Nutzung nachrüsten)** | Minimal mit **My-PV ELWA** (stufenlos) starten | – | – | ⚠️→✅ |
 
 ---
@@ -76,8 +77,9 @@ Beide Varianten sind **später erweiterbar** (Heizstab gegen stufenlosen My-PV E
 ## 🚀 Nächste Schritte
 
 ### **1. Lösung auswählen**
-- [ ] **PV-integriert?** → [heizstab-projekt-zusammenfassung.md](./heizstab-projekt-zusammenfassung.md) lesen
-- [ ] **Minimalistisch?** → [heizstab-minimalistische-loesung.md](./heizstab-minimalistische-loesung.md) lesen
+- [ ] **PV-integriert?** → [heizstab-projekt-zusammenfassung.md](./heizstab-projekt-zusammenfassung.md)
+- [ ] **Minimal A (Zeitschaltuhr)?** → [heizstab-variante-a-zeitschaltuhr.md](./heizstab-variante-a-zeitschaltuhr.md)
+- [ ] **Minimal B (Ultra-Minimal)?** → [heizstab-variante-b-ultra-minimal.md](./heizstab-variante-b-ultra-minimal.md)
 
 ### **2. Komponenten bestellen**
 - **PV-integriert:** My-PV ELWA (stufenlos) + Raspberry Pi + USB-RS485 + **Schütz 25A** + Shelly 1PM (nur für Schütz-Ansteuerung, max. 16A!)
