@@ -165,25 +165,39 @@ FI → LS 16A → Zeitschaltuhr → Thermostat (Tauchfühler) → Heizstab (ohne
 ### **🔹 Phase 2: Heizstab einbauen (1 Tag)**
 **📸 Dein Pufferspeicher hat einen freien 2"-Flansch – perfekt für den Heizstab!**
 
-#### **Benötigte Werkzeuge:**
-- Maulschlüssel (für Flansch-Schrauben)
-- Teflonband (für Abdichtung)
-- Dichtungsring (meist im Lieferumfang des Heizstabs)
+> ⚠️ **WICHTIG – SICHERHEIT:** Dein Pufferspeicher ist eine **geschlossene, druckbeaufschlagte Anlage** (Betriebsdruck typisch **1,0–2,5 bar**, max. lt. Typenschild meist 3 bar, Sicherheitsventil 3 bar). Der Flansch sitzt **ganz oben** – der Tank ist also **randvoll mit Wasser**. **Den Flansch NIEMALS einfach öffnen**, sonst läuft Wasser aus und es besteht Verletzungs-/Sachschaden-Gefahr!
 
-#### **Schritte:**
-1. **Strom abschalten** (Sicherung für Pufferspeicher)
-2. **Wasser ablassen** (falls nötig, aber meist nicht nötig, da Flansch oben ist)
-3. **Flansch-Schrauben lösen** (8 Schrauben mit Maulschlüssel)
-4. **Dichtungsring prüfen** (falls alt, ersetzen)
-5. **Heizstab einschrauben:**
-   - Mit **Teflonband** am Gewinde abdichten
-   - **Heizstab vollständig eintauchen** (mind. 30 cm im Wasser!)
-6. **Flansch wieder festziehen** (gleichmäßig anziehen, kein Verzug!)
-7. **Dichtheit prüfen:**
-   - Pufferspeicher langsam mit Wasser befüllen
-   - Auf Undichtigkeiten achten
+#### **🔴 Schritt 0: Anlage sicher drucklos machen & entleeren (VOR dem Öffnen!)**
+1. **Heizung ausschalten** (ETA SH 20 aus, alle Pumpen aus – am besten Hauptschalter Heizung AUS)
+2. **Strom für Pufferspeicher-Heizstab** abdrehen (Sicherung raus)
+3. **Druck ablassen:** Am Manometer prüfen, dann über **Entleerungshahn am tiefsten Punkt** (oder Ausdehnungsgefäß-Ablass) das System auf **0 bar** bringen (Manometer = 0,0 bar)
+4. **Wasser ablassen bis unter den Flansch:** Da der Flansch **oben** sitzt, musst du den betroffenen 1000L-Tank **weitgehend entleeren** (Wasserstand sichtbar unter Flanschkante). Auffangwanne/Eimer bereithalten!
+   - 💡 **Tipp:** Alternativ nur Druck ablassen (0 bar) und dann **schnell** arbeiten: Flansch öffnen, Heizstab rein, sofort wieder zu – Wasserverlust mit Eimer auffangen (Methode für erfahrene Handwerker)
+5. **Restdruck kontrollieren:** Flanschschrauben nur lösen, wenn wirklich **kein Druck** mehr anliegt und Wasserpegel unter Flansch
 
-**💰 Kosten für Heizungsbauer (falls nötig):** **~100–200 €**
+#### **Benötigte Werkzeuge & Material:**
+- Maulschlüssel (für die 8 Flansch-Schrauben)
+- Teflonband (Gewindedichtung 2") oder Hanf + Dichtpaste
+- **Neuer Dichtungsring** für den Flansch (alte ist platt – immer erneuern!)
+- Auffangwanne / Eimer (mind. 20 L)
+- Taschenlampe (um Wasserpegel im Tank zu sehen)
+
+#### **Schritte (erst nach Schritt 0!):**
+1. **Flansch-Schrauben lösen** (8 Schrauben, kreuzweise, gleichmäßig – letzter Rest Wasser auffangen)
+2. Alten Blindflansch/Dichtung entfernen, Flanschfläche reinigen
+3. **Dichtungsring prüfen/erneuern** (muss neu sein!)
+4. **Heizstab einschrauben:**
+   - Gewinde mit **Teflonband** (5–8 Lagen, im Uhrzeigersinn) abdichten
+   - Heizstab so einschrauben, dass er **vollständig im Wasser eintaucht** (mind. 30 cm – sonst Trockenlauf → Durchbrennen!)
+   - Eintauchtiefe vorher messen (Meterstab durch Flanschloch stecken – siehe Foto `puffer-top-schraube-meterstab.jpg`)
+5. **Flansch wieder aufsetzen und festziehen:** Schrauben **kreuzweise gleichmäßig** anziehen (Drehmoment gleichmäßig, kein Verzug – sonst undicht!)
+6. **Wiederbefüllen:** Über Füllhahn langsam Wasser einfüllen, **alle Entlüfter öffnen** (oben am Puffer, an Heizkörpern, an der Weiche), bis luftfrei Wasser kommt
+7. **Druck auf Betriebsdruck bringen:** Kaltwasser auf **~1,0–1,5 bar** einstellen (Manometer), Ausdehnungsgefäß-Vordruck prüfen (sollte ~0,5 bar unter Kaltfülldruck sein)
+8. **Dichtheitsprüfung:** Flansch 24h beobachten, Manometer kontrollieren (Druck darf nicht abfallen), mit Lecksuchspray oder Seifenwasser prüfen
+9. **Erst JETZT Strom an den Heizstab** (nie trocken betreiben!)
+10. Sicherheitsventil-Test (Hebel kurz anheben – muss Wasser austreten und wieder schließen)
+
+**💰 Kosten für Heizungsbauer (falls nötig):** **~100–200 €** – lohnt sich, wenn du unsicher bist: Der Fachmann hat Befüllpumpe, prüft Ausdehnungsgefäß und macht die Druckprüfung professionell.
 
 ---
 
@@ -432,11 +446,15 @@ LS-Schalter (C16A, 1-polig) ─── Zeitschaltuhr (Hutschiene, 16A) ─── 
 - Kabel verlegen
 - Erdung prüfen
 
-### 11.2 **Heizstab-Einbau**
-✅ **Heizstab muss vollständig im Wasser sein** (sonst Überhitzungsgefahr!)
-✅ **Flansch gleichmäßig anziehen** (kein Verzug, sonst Undichtigkeiten)
-✅ **Dichtungsring prüfen** (ggf. ersetzen)
-✅ **Druckprüfung durchführen** (nach Einbau)
+### 11.2 **Heizstab-Einbau & Druck (KRITISCH!)**
+- 🔴 **Puffer steht unter Druck** (1,0–2,5 bar, max. lt. Typenschild meist 3 bar) – Flansch **nie einfach öffnen**!
+- 🔴 **Vor dem Öffnen:** Heizung+Pumpen AUS, Druck auf **0 bar** ablassen (Manometer!), Wasser ablassen bis Pegel **unter Flansch** (Tank ist randvoll!)
+- ✅ **Heizstab muss vollständig im Wasser sein** (mind. 30 cm Tauchtiefe, sonst Durchbrennen!)
+- ✅ **Neuen Dichtungsring** verwenden, Flansch kreuzweise gleichmäßig anziehen
+- ✅ Wiederbefüllen, entlüften, Kaltfülldruck **1,0–1,5 bar**, Ausdehnungsgefäß-Vordruck prüfen
+- ✅ **Erst nach Befüllen Strom an Heizstab** (nie trocken!)
+- ✅ Druckprüfung/Dichtheit 24h nach Einbau (Manometer darf nicht abfallen)
+- ✅ Sicherheitsventil-Test nach Einbau
 
 ### 11.3 **Betrieb**
 ✅ **Heizstab nur bei Bedarf betreiben** (sonst hohe Stromkosten!)
@@ -623,11 +641,13 @@ Da der Heizstab dauerhaft am Strom hängt, ist der Thermostat die **einzige Rege
 - [ ] FI-Schalter (30 mA Typ A) + LS-Schalter (C16A) + Kabel (NYM-J 3×1,5 mm²) besorgen
 - [ ] Elektriker kontaktieren
 
-### Phase 2: Heizstab einbauen (wie Variante A)
-1. Strom abdrehen, Flansch öffnen (8 Schrauben)
-2. Heizstab mit Teflonband eindrehen, **mind. 30 cm eintauchen**
-3. Flansch gleichmäßig festziehen
-4. Dichtheit prüfen
+### Phase 2: Heizstab einbauen (wie Variante A – inkl. Druck ablassen!)
+1. 🔴 **Heizung+Pumpen AUS, Druck auf 0 bar ablassen, Wasser unter Flansch ablassen** (siehe Variante A, Phase 2 Schritt 0!)
+2. Flansch öffnen (8 Schrauben, kreuzweise), Blindflansch raus, **neuer Dichtungsring**
+3. Heizstab mit Teflonband eindrehen, **mind. 30 cm eintauchen** (Tauchtiefe vorher messen!)
+4. Flansch kreuzweise gleichmäßig festziehen
+5. Wiederbefüllen, entlüften, auf 1,0–1,5 bar bringen
+6. Dichtheit/Druck 24h prüfen, erst dann Strom an
 
 ### Phase 3: Elektroanschluss (Elektriker)
 1. FI (30 mA Typ A) + LS (C16A) im Sicherungskasten

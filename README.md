@@ -92,6 +92,8 @@ Beide Varianten sind **später erweiterbar** (Heizstab gegen stufenlosen My-PV E
 - **Selbsteinbau möglich** (bei minimalistischer Lösung einfacher)
 - **Fremdeinbau empfohlen** (bei Elektroanschluss)
 
+> 🔴 **WICHTIG – Druck am Puffer:** Dein Pufferspeicher ist eine **geschlossene, druckbeaufschlagte Anlage** (~1,0–2,5 bar). Der Flansch sitzt **ganz oben** – der Tank ist randvoll mit Wasser. **Vor dem Öffnen des Flansches unbedingt:** Heizung+Pumpen AUS → Druck auf **0 bar** ablassen (Manometer) → Wasser ablassen, bis Pegel **unter dem Flansch** → erst dann Schrauben lösen! Sonst Wasseraustritt/Spritzgefahr. Details siehe Phase 2 in den Detaildokumenten. Erst nach Wiederbefüllen (1,0–1,5 bar) Strom an den Heizstab – nie trocken betreiben!
+
 ---
 
 ## 🔗 Wichtige Links

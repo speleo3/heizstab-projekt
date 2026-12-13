@@ -153,17 +153,27 @@ AUSSCHALTEN, wenn:
 - [ ] **Kabel besorgen** (NYM-J 5×2,5 mm², 5–10 m)
 
 ### **🔹 Phase 2: Heizstab-Einbau (1 Tag)**
-1. **Strom abschalten** (Sicherung für Pufferspeicher)
-2. **Flansch öffnen:**
-   - 8 Schrauben lösen (Maulschlüssel)
-   - Dichtungsring prüfen (ggf. ersetzen)
-3. **Heizstab einschrauben:**
-   - Mit Teflonband abdichten
-   - Heizstab vollständig eintauchen (mind. 30 cm im Wasser)
-4. **Flansch wieder festziehen** (gleichmäßig anziehen, kein Verzug!)
-5. **Dichtheit prüfen:**
-   - Pufferspeicher langsam mit Wasser befüllen
-   - Auf Undichtigkeiten achten
+> ⚠️ **WICHTIG – SICHERHEIT:** Der Pufferspeicher ist eine **geschlossene, druckbeaufschlagte Anlage** (Betriebsdruck typisch **1,0–2,5 bar**, max. lt. Typenschild meist 3 bar). Der Flansch sitzt **ganz oben** → Tank ist **randvoll**. **Niemals einfach öffnen!** Erst drucklos machen & Wasser ablassen (siehe Checkliste unten), sonst Wasseraustritt/Spritzgefahr!
+
+**🔴 Schritt 0 – Anlage drucklos machen & entleeren (VOR dem Öffnen):**
+1. Heizung + Pumpen AUS (Hauptschalter), Strom für Heizstab-Sicherung AUS
+2. Über Entleerungshahn (tiefster Punkt) Druck auf **0 bar** ablassen (Manometer prüfen!)
+3. Wasser ablassen, bis Pegel **unter die Flanschöffnung** sinkt (bei oberem Flansch = Tank weitgehend entleeren; Auffangwanne bereitstellen)
+4. Erst dann Flansch-Schrauben lösen
+
+**Einbau-Schritte (nach Schritt 0):**
+1. 8 Flansch-Schrauben kreuzweise lösen, Blindflansch entfernen, Fläche reinigen
+2. **Neuen Dichtungsring** auflegen (alte immer erneuern!)
+3. Heizstab mit **Teflonband** (5–8 Lagen) abdichten und einschrauben
+4. **Heizstab muss mind. 30 cm im Wasser eintauchen** (Tauchtiefe vorher mit Meterstab messen – Foto `puffer-top-schraube-meterstab.jpg`!)
+5. Flansch kreuzweise gleichmäßig festziehen (kein Verzug!)
+6. **Wiederbefüllen & entlüften:** Füllhahn langsam öffnen, alle Entlüfter auf (Puffer oben, Heizkörper, Weiche) bis luftfrei
+7. Kaltfülldruck **~1,0–1,5 bar** einstellen, Ausdehnungsgefäß-Vordruck prüfen (~0,5 bar darunter)
+8. **Dichtheitsprüfung 24h:** Flansch beobachten, Manometer (Druckabfall = Leck), ggf. Lecksuchspray
+9. **Erst jetzt Strom an Heizstab** (nie trocken laufen lassen!)
+10. Sicherheitsventil-Test (Hebel anheben → Wasser muss kommen und Ventil wieder schließen)
+
+> 💡 **Tipp:** Heizungsbauer (~100–200 €) beauftragen, wenn unsicher – inkl. Befüllpumpe, Ausdehnungsgefäß-Prüfung und professioneller Druckprüfung.
 
 ### **🔹 Phase 3: Elektroanschluss (1 Tag – Elektriker!)**
 1. **FI-Schalter (30 mA, Typ A) installieren** (Pflicht in Deutschland!)
@@ -263,11 +273,14 @@ AUSSCHALTEN, wenn:
   - 3-Phasen-Anschluss
   - Erdung prüfen
 
-### **9.2 Heizstab-Einbau**
-- **✅ Heizstab muss vollständig im Wasser sein** (sonst Überhitzungsgefahr!)
-- **✅ Flansch gleichmäßig anziehen** (kein Verzug, sonst Undichtigkeiten)
-- **✅ Dichtungsring prüfen** (ggf. ersetzen)
-- **✅ Druckprüfung durchführen** (nach Einbau)
+### **9.2 Heizstab-Einbau & Druck (KRITISCH!)**
+- 🔴 **Puffer ist druckbeaufschlagt** (1,0–2,5 bar, max. lt. Typenschild meist 3 bar) – Flansch **nie einfach öffnen**, sonst Wasseraustritt/Spritzgefahr!
+- 🔴 **Vor dem Öffnen:** Heizung+Pumpen AUS → Druck auf **0 bar** ablassen (Manometer) → Wasser ablassen bis Pegel **unter den oberen Flansch** (Tank randvoll!)
+- ✅ Heizstab vollständig im Wasser (mind. 30 cm Tauchtiefe messen!)
+- ✅ Neuer Dichtungsring, Flansch kreuzweise gleichmäßig anziehen
+- ✅ Wiederbefüllen, entlüften, Kaltfülldruck 1,0–1,5 bar, Ausdehnungsgefäß-Vordruck prüfen
+- ✅ **Erst nach Befüllen Strom an** (nie trocken betreiben!)
+- ✅ Druck-/Dichtheitsprüfung 24h (Manometer konstant?), Sicherheitsventil-Test
 
 ### **9.3 Betrieb**
 - **✅ Heizstab nur bei PV-Überschuss oder günstigem Stromtarif betreiben** (sonst hohe Stromkosten!)
